@@ -76,7 +76,7 @@
     "@types/vscode": "^1.40.0",
     "@typescript-eslint/eslint-plugin": "^2.7.0",
     "@typescript-eslint/parser": "^2.7.0",
-    "eslint": "^6.6.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^6.5.0",
     "eslint-plugin-prettier": "^3.1.1",
     "glob": "^7.1.6",
